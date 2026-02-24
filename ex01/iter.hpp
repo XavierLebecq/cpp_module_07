@@ -1,0 +1,49 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   iter.hpp                                           :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/02/24 16:10:10 by xlebecq           #+#    #+#             */
+/*   Updated: 2026/02/24 17:15:19 by xlebecq          ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#pragma once
+
+#include <iostream>
+
+template <typename T>
+void	iter(T *array, size_t const size, void (*function)(T &))
+{
+	size_t i = 0;
+	while (i < size)
+	{
+		function(array[i]);
+		i++;
+	}	
+}
+
+template <typename T>
+void	iter(T const *array, size_t const size, void (*function)(T const &))
+{
+	size_t i = 0;
+	while (i < size)
+	{
+		function(array[i]);
+		i++;
+	}	
+}
+
+template <typename T>
+void	print(T const &value)
+{
+	std::cout << value << std::endl;
+}
+
+template <typename T>
+void	increment(T &value)
+{
+	value += 1;
+}
