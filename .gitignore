@@ -1,5 +1,7 @@
 *.o
 *.d
 whatever
+iter
+array
 *.swp
 *.bak
