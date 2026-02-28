@@ -6,19 +6,14 @@
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/24 17:31:46 by xlebecq           #+#    #+#             */
-/*   Updated: 2026/02/28 19:58:03 by xlebecq          ###   ########.fr       */
+/*   Updated: 2026/02/28 20:47:15 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "Array.hpp"
 #include <stdexcept>
 
 template <typename T>
-Array<T>::Array()
-{
-	_size = 0;
-	_array = new T[_size];
-}
+Array<T>::Array() : _array(NULL), _size(0) {}
 
 template <typename T>
 Array<T>::Array(unsigned int n)
