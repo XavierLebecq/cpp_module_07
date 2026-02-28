@@ -6,7 +6,7 @@
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/24 16:10:10 by xlebecq           #+#    #+#             */
-/*   Updated: 2026/02/24 17:15:19 by xlebecq          ###   ########.fr       */
+/*   Updated: 2026/02/28 21:58:05 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,9 @@
 template <typename T>
 void	iter(T *array, size_t const size, void (*function)(T &))
 {
+	if (!array || !function)
+		return;
+
 	size_t i = 0;
 	while (i < size)
 	{
@@ -28,6 +31,9 @@ void	iter(T *array, size_t const size, void (*function)(T &))
 template <typename T>
 void	iter(T const *array, size_t const size, void (*function)(T const &))
 {
+	if (!array || !function)
+		return;
+
 	size_t i = 0;
 	while (i < size)
 	{
