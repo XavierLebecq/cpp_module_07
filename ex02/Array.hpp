@@ -6,7 +6,7 @@
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/24 17:34:01 by xlebecq           #+#    #+#             */
-/*   Updated: 2026/02/24 19:05:25 by xlebecq          ###   ########.fr       */
+/*   Updated: 2026/02/28 19:54:44 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,8 @@ class Array
 		Array(unsigned int n);
 		Array(Array const &copy);
 		Array	&operator=(Array const &rhs);
-		T&		operator[](unsigned int index);
+		T&	operator[](unsigned int index);
+		T const&	operator[](unsigned int index) const;
 		~Array();
 		size_t	size() const;
 
