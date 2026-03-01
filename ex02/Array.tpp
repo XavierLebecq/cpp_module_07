@@ -6,21 +6,17 @@
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/24 17:31:46 by xlebecq           #+#    #+#             */
-/*   Updated: 2026/02/28 20:47:15 by xlebecq          ###   ########.fr       */
+/*   Updated: 2026/03/01 14:17:57 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdexcept>
 
 template <typename T>
-Array<T>::Array() : _array(NULL), _size(0) {}
+Array<T>::Array() : _array(0), _size(0) {}
 
 template <typename T>
-Array<T>::Array(unsigned int n)
-{
-	_size = n;
-	_array = new T[_size];
-}
+Array<T>::Array(unsigned int n) : _array(new T[n]), _size(n){}
 
 template <typename T>
 Array<T>::Array(Array const &copy)
