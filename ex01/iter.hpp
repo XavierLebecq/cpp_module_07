@@ -6,13 +6,14 @@
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/24 16:10:10 by xlebecq           #+#    #+#             */
-/*   Updated: 2026/02/28 21:58:05 by xlebecq          ###   ########.fr       */
+/*   Updated: 2026/03/01 13:54:45 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #pragma once
 
 #include <iostream>
+#include <cstddef>
 
 template <typename T>
 void	iter(T *array, size_t const size, void (*function)(T &))
