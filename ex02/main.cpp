@@ -6,12 +6,13 @@
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/24 17:30:14 by xlebecq           #+#    #+#             */
-/*   Updated: 2026/02/28 21:00:42 by xlebecq          ###   ########.fr       */
+/*   Updated: 2026/03/01 14:14:15 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "Array.hpp"
 #include <iostream>
+#include <exception>
 
 int	main()
 {
