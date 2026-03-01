@@ -6,12 +6,13 @@
 /*   By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/24 15:37:29 by xlebecq           #+#    #+#             */
-/*   Updated: 2026/02/24 16:07:35 by xlebecq          ###   ########.fr       */
+/*   Updated: 2026/03/01 13:29:51 by xlebecq          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "whatever.hpp"
 #include <iostream>
+#include <string>
 
 int	main()
 {
